@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="54" viewBox="0 0 1200 54" role="img">
+<defs>
+<linearGradient id="bgSeducation" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#070A0E"/>
+  <stop offset="0.55" stop-color="#0B0F14"/>
+  <stop offset="1" stop-color="#0D1A2B"/>
+</linearGradient>
+<linearGradient id="accSeducation" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#3B82F6"/>
+  <stop offset="0.5" stop-color="#22D3EE"/>
+  <stop offset="1" stop-color="#8B5CF6"/>
+</linearGradient>
+<linearGradient id="nameSeducation" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#FFFFFF"/>
+  <stop offset="0.6" stop-color="#DCEEFB"/>
+  <stop offset="1" stop-color="#22D3EE"/>
+</linearGradient>
+<radialGradient id="glowSeducation" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#22D3EE" stop-opacity="0.30"/>
+  <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+</radialGradient>
+<pattern id="gridSeducation" width="40" height="40" patternUnits="userSpaceOnUse">
+  <path d="M40 0H0V40" fill="none" stroke="#182430" stroke-width="1"/>
+</pattern>
+</defs>
+<rect width="1200" height="54" fill="none"/>
+<text x="0" y="26" font-family="'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#22D3EE" font-weight="700" letter-spacing="2.4" text-anchor="start" opacity="0.85">02</text>
+<text x="0" y="46" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#E6EDF3" font-weight="600" letter-spacing="3.4" text-anchor="start" opacity="1.0">EDUCATION</text>
+<rect x="0" y="53" width="1200" height="1" fill="#1E2C3A"/>
+<rect x="0" y="52.4" width="86" height="2.2" fill="url(#accSeducation)"/>
+<circle cx="96" cy="53.4" r="2.6" fill="#22D3EE" opacity="0.9"/>
+</svg>
